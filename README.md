@@ -51,7 +51,8 @@ Casual spelers van 10 jaar en ouder.
 
 ### Bewijs
 
-*(Plaats hier een screenshot van je project)*
+<img width="1904" height="797" alt="image" src="https://github.com/user-attachments/assets/9acb744e-0668-4bbf-8f4c-1360b10fa5e6" />
+
 
 ---
 

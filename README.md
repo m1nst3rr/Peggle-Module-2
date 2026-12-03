@@ -71,8 +71,8 @@ Casual spelers van 10 jaar en ouder.
 - Gebruik van switch statements
 
 ### Bewijs
+<img width="883" height="1644" alt="Screenshot_20261203_121929_Samsung Notes" src="https://github.com/user-attachments/assets/05209536-863f-453e-b41d-2223fca896d8" />
 
-*(Plaats hier een screenshot van je concept of game)*
 
 ---
 
